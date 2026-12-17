@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.doomhosting.com.ico",
     "slug": "minecraft",
     "status": "up",
-    "uptime": "82.39%",
-    "uptimeDay": "0.01%",
-    "uptimeWeek": "19.50%",
+    "uptime": "82.41%",
+    "uptimeDay": "8.46%",
+    "uptimeWeek": "20.70%",
     "uptimeMonth": "66.90%",
-    "uptimeYear": "82.39%",
+    "uptimeYear": "82.41%",
     "time": 5263,
     "timeDay": 3305,
     "timeWeek": 2304,
-    "timeMonth": 4500,
+    "timeMonth": 4444,
     "timeYear": 5263,
     "dailyMinutesDown": {
       "2026-10-09": 318,
@@ -60,7 +60,7 @@
     "time": 355,
     "timeDay": 244,
     "timeWeek": 295,
-    "timeMonth": 303,
+    "timeMonth": 296,
     "timeYear": 355,
     "dailyMinutesDown": {}
   },
@@ -78,7 +78,7 @@
     "time": 1063,
     "timeDay": 936,
     "timeWeek": 914,
-    "timeMonth": 935,
+    "timeMonth": 941,
     "timeYear": 1063,
     "dailyMinutesDown": {}
   },
@@ -114,7 +114,7 @@
     "time": 213,
     "timeDay": 204,
     "timeWeek": 243,
-    "timeMonth": 208,
+    "timeMonth": 206,
     "timeYear": 213,
     "dailyMinutesDown": {
       "2026-10-16": 282,
@@ -137,7 +137,7 @@
     "time": 676,
     "timeDay": 723,
     "timeWeek": 696,
-    "timeMonth": 673,
+    "timeMonth": 674,
     "timeYear": 676,
     "dailyMinutesDown": {
       "2026-10-16": 282,
@@ -160,7 +160,7 @@
     "time": 1289,
     "timeDay": 1407,
     "timeWeek": 1337,
-    "timeMonth": 1252,
+    "timeMonth": 1268,
     "timeYear": 1289,
     "dailyMinutesDown": {
       "2026-11-24": 1239,
@@ -182,7 +182,7 @@
     "time": 157,
     "timeDay": 128,
     "timeWeek": 135,
-    "timeMonth": 134,
+    "timeMonth": 135,
     "timeYear": 157,
     "dailyMinutesDown": {}
   },
@@ -200,7 +200,7 @@
     "time": 695,
     "timeDay": 719,
     "timeWeek": 673,
-    "timeMonth": 695,
+    "timeMonth": 699,
     "timeYear": 695,
     "dailyMinutesDown": {}
   },
@@ -218,7 +218,7 @@
     "time": 673,
     "timeDay": 726,
     "timeWeek": 643,
-    "timeMonth": 669,
+    "timeMonth": 668,
     "timeYear": 673,
     "dailyMinutesDown": {}
   },
@@ -254,7 +254,7 @@
     "time": 578,
     "timeDay": 669,
     "timeWeek": 546,
-    "timeMonth": 602,
+    "timeMonth": 604,
     "timeYear": 578,
     "dailyMinutesDown": {
       "2026-10-09": 28
@@ -274,7 +274,7 @@
     "time": 57,
     "timeDay": 61,
     "timeWeek": 43,
-    "timeMonth": 54,
+    "timeMonth": 55,
     "timeYear": 57,
     "dailyMinutesDown": {
       "2026-10-09": 27
@@ -294,7 +294,7 @@
     "time": 410,
     "timeDay": 342,
     "timeWeek": 407,
-    "timeMonth": 411,
+    "timeMonth": 406,
     "timeYear": 410,
     "dailyMinutesDown": {}
   },
@@ -330,7 +330,7 @@
     "time": 652,
     "timeDay": 697,
     "timeWeek": 682,
-    "timeMonth": 669,
+    "timeMonth": 668,
     "timeYear": 652,
     "dailyMinutesDown": {
       "2026-10-09": 355
