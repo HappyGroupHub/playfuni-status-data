@@ -4,17 +4,17 @@
     "url": "https://www.doomhosting.com/api/query/minecraft?host=playfuni.net",
     "icon": "https://icons.duckduckgo.com/ip3/www.doomhosting.com.ico",
     "slug": "minecraft",
-    "status": "down",
-    "uptime": "71.90%",
-    "uptimeDay": "27.38%",
+    "status": "up",
+    "uptime": "71.87%",
+    "uptimeDay": "27.39%",
     "uptimeWeek": "6.94%",
-    "uptimeMonth": "36.61%",
-    "uptimeYear": "71.90%",
-    "time": 4761,
-    "timeDay": 3426,
-    "timeWeek": 1952,
-    "timeMonth": 3032,
-    "timeYear": 4761,
+    "uptimeMonth": "36.50%",
+    "uptimeYear": "71.87%",
+    "time": 4778,
+    "timeDay": 4579,
+    "timeWeek": 2363,
+    "timeMonth": 3114,
+    "timeYear": 4778,
     "dailyMinutesDown": {
       "2026-10-09": 318,
       "2026-10-12": 583,
@@ -54,7 +54,7 @@
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-27": 1198,
-      "2026-12-28": 0
+      "2026-12-28": 49
     }
   },
   {
