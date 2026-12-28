@@ -1,7 +1,7 @@
 url: https://www.doomhosting.com/api/query/minecraft?host=playfuni.net
-status: up
+status: down
 code: 200
-responseTime: 6727
-lastUpdated: 2026-12-27T19:58:04.958Z
+responseTime: 124
+lastUpdated: 2026-12-28T02:32:21.511Z
 startTime: 2026-10-09T08:50:41.579Z
 generator: Upptime <https://github.com/upptime/upptime>
