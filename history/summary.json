@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.doomhosting.com.ico",
     "slug": "minecraft",
     "status": "down",
-    "uptime": "71.84%",
-    "uptimeDay": "77.33%",
+    "uptime": "71.77%",
+    "uptimeDay": "69.68%",
     "uptimeWeek": "47.65%",
     "uptimeMonth": "33.33%",
-    "uptimeYear": "71.84%",
+    "uptimeYear": "71.77%",
     "time": 4701,
     "timeDay": 3391,
     "timeWeek": 3585,
@@ -57,7 +57,7 @@
       "2026-12-28": 666,
       "2026-12-30": 548,
       "2026-12-31": 501,
-      "2027-01-01": 0
+      "2027-01-01": 110
     }
   },
   {
