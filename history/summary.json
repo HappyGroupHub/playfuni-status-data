@@ -4,17 +4,17 @@
     "url": "https://www.doomhosting.com/api/query/minecraft?host=playfuni.net",
     "icon": "https://icons.duckduckgo.com/ip3/www.doomhosting.com.ico",
     "slug": "minecraft",
-    "status": "down",
-    "uptime": "71.77%",
-    "uptimeDay": "69.68%",
-    "uptimeWeek": "47.65%",
+    "status": "up",
+    "uptime": "71.54%",
+    "uptimeDay": "42.50%",
+    "uptimeWeek": "47.66%",
     "uptimeMonth": "33.33%",
-    "uptimeYear": "71.77%",
-    "time": 4701,
-    "timeDay": 3391,
-    "timeWeek": 3585,
-    "timeMonth": 3143,
-    "timeYear": 4701,
+    "uptimeYear": "71.54%",
+    "time": 4715,
+    "timeDay": 4006,
+    "timeWeek": 3729,
+    "timeMonth": 3260,
+    "timeYear": 4715,
     "dailyMinutesDown": {
       "2026-10-09": 318,
       "2026-10-12": 583,
@@ -57,7 +57,7 @@
       "2026-12-28": 666,
       "2026-12-30": 548,
       "2026-12-31": 501,
-      "2027-01-01": 110
+      "2027-01-01": 502
     }
   },
   {
@@ -74,7 +74,7 @@
     "time": 334,
     "timeDay": 338,
     "timeWeek": 250,
-    "timeMonth": 261,
+    "timeMonth": 264,
     "timeYear": 334,
     "dailyMinutesDown": {}
   },
@@ -92,7 +92,7 @@
     "time": 1038,
     "timeDay": 640,
     "timeWeek": 859,
-    "timeMonth": 929,
+    "timeMonth": 927,
     "timeYear": 1038,
     "dailyMinutesDown": {}
   },
@@ -110,7 +110,7 @@
     "time": 170,
     "timeDay": 166,
     "timeWeek": 165,
-    "timeMonth": 155,
+    "timeMonth": 157,
     "timeYear": 170,
     "dailyMinutesDown": {}
   },
@@ -120,15 +120,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/discord.com.ico",
     "slug": "funipay-bot",
     "status": "up",
-    "uptime": "97.48%",
+    "uptime": "97.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.48%",
+    "uptimeYear": "97.49%",
     "time": 219,
     "timeDay": 184,
     "timeWeek": 228,
-    "timeMonth": 237,
+    "timeMonth": 239,
     "timeYear": 219,
     "dailyMinutesDown": {
       "2026-10-16": 282,
@@ -143,15 +143,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.funipay.net.ico",
     "slug": "funipay-api",
     "status": "up",
-    "uptime": "97.49%",
+    "uptime": "97.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.49%",
+    "uptimeYear": "97.50%",
     "time": 676,
     "timeDay": 649,
     "timeWeek": 663,
-    "timeMonth": 690,
+    "timeMonth": 688,
     "timeYear": 676,
     "dailyMinutesDown": {
       "2026-10-16": 282,
@@ -166,15 +166,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.funipay.net.ico",
     "slug": "funipay-dashboard",
     "status": "up",
-    "uptime": "97.32%",
+    "uptime": "97.33%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.32%",
+    "uptimeYear": "97.33%",
     "time": 1299,
     "timeDay": 1181,
     "timeWeek": 1312,
-    "timeMonth": 1345,
+    "timeMonth": 1340,
     "timeYear": 1299,
     "dailyMinutesDown": {
       "2026-11-24": 1239,
@@ -214,7 +214,7 @@
     "time": 692,
     "timeDay": 559,
     "timeWeek": 697,
-    "timeMonth": 687,
+    "timeMonth": 684,
     "timeYear": 692,
     "dailyMinutesDown": {}
   },
@@ -232,7 +232,7 @@
     "time": 668,
     "timeDay": 432,
     "timeWeek": 649,
-    "timeMonth": 657,
+    "timeMonth": 653,
     "timeYear": 668,
     "dailyMinutesDown": {}
   },
@@ -250,7 +250,7 @@
     "time": 678,
     "timeDay": 509,
     "timeWeek": 683,
-    "timeMonth": 681,
+    "timeMonth": 679,
     "timeYear": 678,
     "dailyMinutesDown": {}
   },
@@ -268,7 +268,7 @@
     "time": 578,
     "timeDay": 422,
     "timeWeek": 577,
-    "timeMonth": 585,
+    "timeMonth": 580,
     "timeYear": 578,
     "dailyMinutesDown": {
       "2026-10-09": 28
@@ -288,7 +288,7 @@
     "time": 56,
     "timeDay": 34,
     "timeWeek": 53,
-    "timeMonth": 46,
+    "timeMonth": 47,
     "timeYear": 56,
     "dailyMinutesDown": {
       "2026-10-09": 27
@@ -308,7 +308,7 @@
     "time": 401,
     "timeDay": 364,
     "timeWeek": 347,
-    "timeMonth": 372,
+    "timeMonth": 374,
     "timeYear": 401,
     "dailyMinutesDown": {}
   },
@@ -326,7 +326,7 @@
     "time": 156,
     "timeDay": 50,
     "timeWeek": 121,
-    "timeMonth": 141,
+    "timeMonth": 143,
     "timeYear": 156,
     "dailyMinutesDown": {}
   },
@@ -344,7 +344,7 @@
     "time": 655,
     "timeDay": 458,
     "timeWeek": 653,
-    "timeMonth": 679,
+    "timeMonth": 674,
     "timeYear": 655,
     "dailyMinutesDown": {
       "2026-10-09": 355
